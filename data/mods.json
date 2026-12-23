@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T14:42:00Z",
+  "fetchedAt": "2026-12-23T14:29:17Z",
   "mods": [
     {
       "id": "better-weather-discontinued",
@@ -23,9 +23,9 @@
         "1.16.1"
       ],
       "stats": {
-        "downloads_cf": 2968454,
+        "downloads_cf": 2968887,
         "downloads_mr": 0,
-        "downloads_total": 2968454
+        "downloads_total": 2968887
       }
     },
     {
@@ -50,9 +50,9 @@
         "1.15.2"
       ],
       "stats": {
-        "downloads_cf": 154871,
+        "downloads_cf": 154874,
         "downloads_mr": 0,
-        "downloads_total": 154871
+        "downloads_total": 154874
       }
     },
     {
@@ -82,9 +82,9 @@
         "1.16.5"
       ],
       "stats": {
-        "downloads_cf": 9668119,
-        "downloads_mr": 1887537,
-        "downloads_total": 11555656
+        "downloads_cf": 9671564,
+        "downloads_mr": 1889863,
+        "downloads_total": 11561427
       }
     },
     {
@@ -112,9 +112,9 @@
         "1.18"
       ],
       "stats": {
-        "downloads_cf": 7656860,
+        "downloads_cf": 7660704,
         "downloads_mr": 0,
-        "downloads_total": 7656860
+        "downloads_total": 7660704
       }
     },
     {
@@ -144,9 +144,9 @@
         "1.16"
       ],
       "stats": {
-        "downloads_cf": 2982346,
+        "downloads_cf": 2983455,
         "downloads_mr": 0,
-        "downloads_total": 2982346
+        "downloads_total": 2983455
       }
     },
     {
@@ -169,9 +169,9 @@
         "1.16"
       ],
       "stats": {
-        "downloads_cf": 5252,
+        "downloads_cf": 5253,
         "downloads_mr": 0,
-        "downloads_total": 5252
+        "downloads_total": 5253
       }
     },
     {
@@ -204,9 +204,9 @@
         "1.19.2"
       ],
       "stats": {
-        "downloads_cf": 101237402,
-        "downloads_mr": 16317849,
-        "downloads_total": 117555251
+        "downloads_cf": 101309289,
+        "downloads_mr": 16334393,
+        "downloads_total": 117643682
       }
     },
     {
@@ -236,9 +236,9 @@
         "1.20.1"
       ],
       "stats": {
-        "downloads_cf": 19980491,
-        "downloads_mr": 2255261,
-        "downloads_total": 22235752
+        "downloads_cf": 20011808,
+        "downloads_mr": 2259840,
+        "downloads_total": 22271648
       }
     },
     {
@@ -298,9 +298,9 @@
         "1.16.4"
       ],
       "stats": {
-        "downloads_cf": 45493994,
-        "downloads_mr": 2610896,
-        "downloads_total": 48104890
+        "downloads_cf": 45504885,
+        "downloads_mr": 2612826,
+        "downloads_total": 48117711
       }
     },
     {
@@ -322,9 +322,9 @@
         "1.16.5"
       ],
       "stats": {
-        "downloads_cf": 20798,
+        "downloads_cf": 20800,
         "downloads_mr": 0,
-        "downloads_total": 20798
+        "downloads_total": 20800
       }
     },
     {
@@ -380,9 +380,9 @@
         "1.16.4"
       ],
       "stats": {
-        "downloads_cf": 6840597,
+        "downloads_cf": 6840800,
         "downloads_mr": 0,
-        "downloads_total": 6840597
+        "downloads_total": 6840800
       }
     },
     {
@@ -408,9 +408,9 @@
         "1.16.5"
       ],
       "stats": {
-        "downloads_cf": 34781488,
-        "downloads_mr": 1384850,
-        "downloads_total": 36166338
+        "downloads_cf": 34788640,
+        "downloads_mr": 1385545,
+        "downloads_total": 36174185
       }
     },
     {
@@ -434,9 +434,9 @@
         "1.18.2"
       ],
       "stats": {
-        "downloads_cf": 1990641,
+        "downloads_cf": 1990802,
         "downloads_mr": 0,
-        "downloads_total": 1990641
+        "downloads_total": 1990802
       }
     },
     {
@@ -461,9 +461,9 @@
         "1.20.1"
       ],
       "stats": {
-        "downloads_cf": 15169443,
-        "downloads_mr": 854047,
-        "downloads_total": 16023490
+        "downloads_cf": 15190096,
+        "downloads_mr": 855716,
+        "downloads_total": 16045812
       }
     },
     {
@@ -520,9 +520,9 @@
         "1.16.1"
       ],
       "stats": {
-        "downloads_cf": 63431330,
+        "downloads_cf": 63443051,
         "downloads_mr": 0,
-        "downloads_total": 63431330
+        "downloads_total": 63443051
       }
     },
     {
@@ -545,9 +545,9 @@
         "1.16.5"
       ],
       "stats": {
-        "downloads_cf": 1050918,
+        "downloads_cf": 1051171,
         "downloads_mr": 0,
-        "downloads_total": 1050918
+        "downloads_total": 1051171
       }
     },
     {
@@ -569,9 +569,9 @@
         "1.18.2"
       ],
       "stats": {
-        "downloads_cf": 180906,
+        "downloads_cf": 180907,
         "downloads_mr": 0,
-        "downloads_total": 180906
+        "downloads_total": 180907
       }
     },
     {
@@ -600,9 +600,9 @@
         "1.20.1"
       ],
       "stats": {
-        "downloads_cf": 44856198,
-        "downloads_mr": 12439183,
-        "downloads_total": 57295381
+        "downloads_cf": 44901946,
+        "downloads_mr": 12449991,
+        "downloads_total": 57351937
       }
     },
     {
@@ -638,9 +638,9 @@
         "1.12.2"
       ],
       "stats": {
-        "downloads_cf": 62486709,
-        "downloads_mr": 1896679,
-        "downloads_total": 64383388
+        "downloads_cf": 62494092,
+        "downloads_mr": 1897386,
+        "downloads_total": 64391478
       }
     },
     {
@@ -659,9 +659,9 @@
         "1.12.2"
       ],
       "stats": {
-        "downloads_cf": 34030,
+        "downloads_cf": 34036,
         "downloads_mr": 0,
-        "downloads_total": 34030
+        "downloads_total": 34036
       }
     },
     {
@@ -700,9 +700,9 @@
         "1.20.1"
       ],
       "stats": {
-        "downloads_cf": 46275654,
-        "downloads_mr": 8546528,
-        "downloads_total": 54822182
+        "downloads_cf": 46324287,
+        "downloads_mr": 8558029,
+        "downloads_total": 54882316
       }
     },
     {
@@ -724,9 +724,9 @@
         "1.16.4"
       ],
       "stats": {
-        "downloads_cf": 740564,
+        "downloads_cf": 740630,
         "downloads_mr": 0,
-        "downloads_total": 740564
+        "downloads_total": 740630
       }
     },
     {
@@ -828,9 +828,9 @@
         "1.16.2"
       ],
       "stats": {
-        "downloads_cf": 53183884,
+        "downloads_cf": 53195222,
         "downloads_mr": 0,
-        "downloads_total": 53183884
+        "downloads_total": 53195222
       }
     },
     {
@@ -900,9 +900,9 @@
         "1.21.1"
       ],
       "stats": {
-        "downloads_cf": 125156,
+        "downloads_cf": 125364,
         "downloads_mr": 0,
-        "downloads_total": 125156
+        "downloads_total": 125364
       }
     },
     {
@@ -924,9 +924,9 @@
         "1.16.4"
       ],
       "stats": {
-        "downloads_cf": 2571970,
+        "downloads_cf": 2572110,
         "downloads_mr": 0,
-        "downloads_total": 2571970
+        "downloads_total": 2572110
       }
     },
     {
@@ -947,9 +947,9 @@
         "1.16.4"
       ],
       "stats": {
-        "downloads_cf": 4373,
+        "downloads_cf": 4375,
         "downloads_mr": 0,
-        "downloads_total": 4373
+        "downloads_total": 4375
       }
     },
     {
@@ -972,9 +972,9 @@
         "1.21.1"
       ],
       "stats": {
-        "downloads_cf": 5874,
-        "downloads_mr": 8923,
-        "downloads_total": 14797
+        "downloads_cf": 5875,
+        "downloads_mr": 8933,
+        "downloads_total": 14808
       }
     },
     {
@@ -1002,9 +1002,9 @@
         "1.20.1"
       ],
       "stats": {
-        "downloads_cf": 1194066,
-        "downloads_mr": 115536,
-        "downloads_total": 1309602
+        "downloads_cf": 1199905,
+        "downloads_mr": 116557,
+        "downloads_total": 1316462
       }
     },
     {
@@ -1032,9 +1032,9 @@
         "1.20.1"
       ],
       "stats": {
-        "downloads_cf": 1131386,
-        "downloads_mr": 103306,
-        "downloads_total": 1234692
+        "downloads_cf": 1135927,
+        "downloads_mr": 104194,
+        "downloads_total": 1240121
       }
     },
     {
@@ -1062,9 +1062,9 @@
         "1.20.1"
       ],
       "stats": {
-        "downloads_cf": 1070480,
-        "downloads_mr": 86833,
-        "downloads_total": 1157313
+        "downloads_cf": 1074734,
+        "downloads_mr": 87526,
+        "downloads_total": 1162260
       }
     }
   ]
